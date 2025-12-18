@@ -1,0 +1,145 @@
+    <!DOCTYPE html>
+    <html lang="ru">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Права и обязанности студентов КР</title>
+    <link rel="stylesheet" href="../css/style.css">
+    </head>
+    <body>
+    <header class="header">
+    <div class="logo">🎓 STUDENT.KG</div>
+    <nav id="nav">
+        <a href="#about">О проекте</a>
+        <a href="#rights">Права</a>
+        <a href="#duties">Обязанности</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#feedback">Обратная связь</a>
+    </nav>
+    <div class="burger" id="burger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+    </header>
+
+    <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1581092580490-7e8c3c5b4c9e?auto=format&fit=crop&w=1600&q=80');">
+    <div class="hero-overlay">
+        <h1>Информационный портал студентов Кыргызстана</h1>
+        <p>Права, обязанности и система онлайн-обратной связи для защиты интересов студентов Кыргызской Республики</p>
+        <a href="#feedback" class="hero-btn">Подать обращение</a>
+    </div>
+    </section>
+
+    <section id="about" class="section">
+    <div class="section-content">
+        <h2>О проекте</h2>
+        <p>Данный веб-сайт разработан с целью информирования студентов Кыргызстана о их правах и обязанностях, а также предоставления возможности направлять обращения через онлайн-систему.</p>
+    </div>
+    </section>
+
+    <section id="rights" class="section gray">
+    <div class="section-content">
+        <h2>Права студентов</h2>
+        <div class="cards">
+        <a href="education.html" class="card">📘 Право на качественное образование</a>
+        <a href="freedom.html" class="card">🎓 Право на академическую свободу</a>
+        <a href="scholarship.html" class="card">💰 Право на получение стипендии</a>
+        <a href="management.html" class="card">🏛 Право на участие в управлении ВУЗом</a>
+        <a href="protection.html" class="card">⚖ Право на защиту своих интересов</a>
+        </div>
+    </div>
+    </section>
+
+    <section id="duties" class="section">
+        <div class="section-content">
+          <h2>Обязанности студентов</h2>
+          <div class="cards">
+            <a href="learning.html" class="card">📚 Добросовестное обучение</a>
+            <a href="rules.html" class="card">📜 Соблюдение устава учебного заведения</a>
+            <a href="respect.html" class="card">🤝 Уважение преподавателей и студентов</a>
+            <a href="honesty.html" class="card">🚫 Соблюдение академической честности</a>
+            <a href="laws.html" class="card">🇰🇬 Соблюдение законов КР</a>
+          </div>
+        </div>
+      </section>
+      
+
+    <section id="gallery" class="section gray">
+    <div class="section-content">
+        <h2>Студенты Кыргызстана</h2>
+        <div class="gallery">
+        <img src="https://data.vb.kg/image/big/2020-06-05_12-40-13_450861.jpg" alt="Студенты КР">
+        <img src="https://24.kg/files/media/387/387745.jpg" alt="Студенты КР">
+        <img src="https://lh3.googleusercontent.com/proxy/7NyO6YDfFphq4rnkx0zaE7KXlAal1opnee9VpPyzP0Fb0IfEhUJVSXa1w0PLyk48OQiIJQTsQLUeFIU4vmrHGjYzc86NNBpFjjcIv1x65SRZphg" alt="Студенты КР">
+        </div>
+    </div>
+    </section>
+
+    <section id="feedback" class="section">
+    <div class="section-content" style="text-align:center;">
+        <h2>Онлайн-обратная связь</h2>
+        <p>Вы можете направить обращение, жалобу или предложение через систему онлайн-обратной связи.</p>
+        <button class="open-modal">Подать обращение</button>
+    </div>
+    </section>
+
+    <!-- MODAL FORM -->
+    <div class="modal" id="feedbackModal">
+    <div class="modal-box">
+        <button class="modal-close">&times;</button>
+        <h3>Форма обращения</h3>
+        <p class="modal-subtitle">Заполните все поля</p>
+
+        <form id="form">
+        <div class="field">
+            <label for="title">Тема</label>
+            <input type="text" name="title" id="title" required>
+        </div>
+        <div class="field">
+            <label for="name">ФИО</label>
+            <input type="text" name="name" id="name" required>
+        </div>
+        <div class="field">
+            <label for="time">Время</label>
+            <input type="text" name="time" id="time" required>
+        </div>
+        <div class="field">
+            <label for="message">Сообщение</label>
+            <input type="text" name="message" id="message" required>
+        </div>
+        <div class="field">
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" required>
+        </div>
+        <div class="field">
+            <label for="number">Телефон</label>
+            <input type="text" name="number" id="number" required>
+        </div>
+
+        <input type="submit" id="button" value="Отправить">
+        </form>
+    </div>
+    </div>
+
+    <!-- SUCCESS POPUP -->
+    <div class="success-modal" id="successModal">
+    <div class="success-content">
+        <div class="check">✔</div>
+        <h2>Обращение отправлено</h2>
+        <p>Спасибо! Ваше обращение успешно принято и будет рассмотрено.</p>
+        <button id="successClose">Закрыть</button>
+    </div>
+    </div>
+
+    <footer class="footer">
+    <p>© 2025 Информационный портал студентов Кыргызской Республики <br>Казыбекова Айтурган</p>
+    </footer>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+    emailjs.init('hDVOE0lWF7NSA2kAf');
+    </script>
+    <script src="../app.js"></script>
+    </body>
+    </html>
